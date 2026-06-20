@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dd2d3n3ydsj8w"
+path="res://.godot/imported/minecraft hit.mp3-1b7029a856a65078e63a6efcb70260b0.mp3str"
+
+[deps]
+
+source_file="res://Sounds/lose heart/minecraft hit.mp3"
+dest_files=["res://.godot/imported/minecraft hit.mp3-1b7029a856a65078e63a6efcb70260b0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

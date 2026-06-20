@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://yqfebegdvnj6"]
+
+[ext_resource type="Script" uid="uid://cbvu1k1h0g44o" path="res://Script/kill_zone.gd" id="1_aynid"]
+
+[node name="KillZone" type="Area2D"]
+script = ExtResource("1_aynid")
+
+[node name="Timer" type="Timer" parent="."]

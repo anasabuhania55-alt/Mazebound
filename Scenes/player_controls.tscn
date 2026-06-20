@@ -1,0 +1,615 @@
+[gd_scene load_steps=8 format=3 uid="uid://b6f8i8qmdkftk"]
+
+[ext_resource type="Script" uid="uid://byllooeigp4q2" path="res://Script/player_controls.gd" id="1_j2jf7"]
+[ext_resource type="Texture2D" uid="uid://do58a3atx4g7y" path="res://Assets/16.png" id="2_j2jf7"]
+[ext_resource type="FontFile" uid="uid://i0prjxkllwar" path="res://Ui/RetroByte.ttf" id="3_pl3xe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kw5h6"]
+bg_color = Color(0.16862746, 0.12156863, 0.078431375, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yokj8"]
+bg_color = Color(0.41960785, 0.24313726, 0.11764706, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y8uxl"]
+bg_color = Color(0.23921569, 0.16470589, 0.09411765, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0dj5o"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_j2jf7")
+
+[node name="Label" type="Label" parent="."]
+z_index = 2
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 791.0
+offset_top = 197.99994
+offset_right = 1091.0
+offset_bottom = 280.99994
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 94
+text = "Player 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move forward" type="Label" parent="Label"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = 28.500061
+offset_right = 73.0
+offset_bottom = 111.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move forward"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="w" type="Label" parent="Label/Move forward"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 19.0
+offset_top = -41.5
+offset_right = 319.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "W"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move back" type="Label" parent="Label"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -252.0
+offset_top = 55.50006
+offset_right = 48.0
+offset_bottom = 138.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="s" type="Label" parent="Label/Move back"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 43.0
+offset_top = -41.5
+offset_right = 343.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "S"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move left" type="Label" parent="Label"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -261.0
+offset_top = 84.50006
+offset_right = 39.0
+offset_bottom = 167.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move left"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="A" type="Label" parent="Label/Move left"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 53.0
+offset_top = -41.5
+offset_right = 353.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move right" type="Label" parent="Label"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = 112.50006
+offset_right = 50.0
+offset_bottom = 195.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move right"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="D" type="Label" parent="Label/Move right"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 42.0
+offset_top = -41.5
+offset_right = 342.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Attack" type="Label" parent="Label"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.0
+offset_top = 143.50006
+offset_right = 24.0
+offset_bottom = 226.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Attack"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="F" type="Label" parent="Label/Attack"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 67.0
+offset_top = -41.5
+offset_right = 367.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "F"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="."]
+z_index = 2
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 781.0
+offset_top = 452.0
+offset_right = 1092.0
+offset_bottom = 555.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 94
+text = "Player 2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move forward" type="Label" parent="Label2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = 28.500061
+offset_right = 73.0
+offset_bottom = 111.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move forward"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="w" type="Label" parent="Label2/Move forward"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 19.0
+offset_top = -41.5
+offset_right = 319.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "↑"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move back" type="Label" parent="Label2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -252.0
+offset_top = 55.50006
+offset_right = 48.0
+offset_bottom = 138.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="s" type="Label" parent="Label2/Move back"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 43.0
+offset_top = -41.5
+offset_right = 343.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "↓"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move left" type="Label" parent="Label2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -261.0
+offset_top = 84.50006
+offset_right = 39.0
+offset_bottom = 167.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move left"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="A" type="Label" parent="Label2/Move left"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 53.0
+offset_top = -41.5
+offset_right = 353.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "←"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Move right" type="Label" parent="Label2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = 112.50006
+offset_right = 50.0
+offset_bottom = 195.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Move right"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="D" type="Label" parent="Label2/Move right"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 42.0
+offset_top = -41.5
+offset_right = 342.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "→"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Attack" type="Label" parent="Label2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.0
+offset_top = 143.50006
+offset_right = 24.0
+offset_bottom = 226.50006
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "Attack"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="M" type="Label" parent="Label2/Attack"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 67.0
+offset_top = -41.5
+offset_right = 367.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23956853, 0.1809527, 0.06461721, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.627451, 0.4392157, 0.18039216, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 10
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 32
+text = "M"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExitButton" type="Button" parent="."]
+z_index = 2
+offset_left = 873.0
+offset_top = 768.99994
+offset_right = 990.0
+offset_bottom = 815.99994
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.8980392, 0.7529412, 0.48235294, 1)
+theme_override_colors/font_pressed_color = Color(0.7882353, 0.6039216, 0.23921569, 1)
+theme_override_colors/font_hover_color = Color(0.7882353, 0.6039216, 0.23921569, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.9529412, 0.6509804, 1)
+theme_override_fonts/font = ExtResource("3_pl3xe")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_kw5h6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yokj8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y8uxl")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0dj5o")
+text = "Back
+"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(935, 416.99997)
+scale = Vector2(16.545456, 19.234041)
+texture = ExtResource("2_j2jf7")
+region_enabled = true
+region_rect = Rect2(81.78692, 0.9654274, 44.17746, 47.249554)
+
+[connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]

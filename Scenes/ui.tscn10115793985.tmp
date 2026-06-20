@@ -1,0 +1,183 @@
+[gd_scene load_steps=12 format=3 uid="uid://dbn1mg7taealy"]
+
+[ext_resource type="Script" uid="uid://dppjqvvas0v0a" path="res://Script/UI.gd" id="1_q7pk6"]
+[ext_resource type="Texture2D" uid="uid://c1t77xhsonnb0" path="res://Ui/pink heart.png" id="1_s83e8"]
+[ext_resource type="Texture2D" uid="uid://mauietaen713" path="res://Assets/The Female Adventurer - Premium/Idle/Normal/Idle.png" id="3_7slmo"]
+[ext_resource type="Texture2D" uid="uid://c5ysb4jvs3x64" path="res://Assets/The Male adventurer - Premium/Idle/Normal/idle.png" id="4_eyemg"]
+[ext_resource type="Texture2D" uid="uid://b7hvfpdr2fou1" path="res://Ui/blueheartt.png" id="4_j03fn"]
+[ext_resource type="Texture2D" uid="uid://ds2jnei162ept" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/coin/coin_1.png" id="5_m78vo"]
+[ext_resource type="Texture2D" uid="uid://bh1jskmobhb3o" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/keys/keys_1_1.png" id="6_smcll"]
+[ext_resource type="AudioStream" uid="uid://j8c5al52wcsq" path="res://lose heart/losing-horn-313723.mp3" id="8_ryf15"]
+
+[sub_resource type="Animation" id="Animation_mmixe"]
+resource_name = "LoseHeart"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HBoxContainer/Player1_UI/P1_Heart1:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0333333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LoseHeart:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.06666672),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_nt8jn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HBoxContainer/Player1_UI/P1_Heart1:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LoseHeart:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g0wmg"]
+_data = {
+&"LoseHeart": SubResource("Animation_mmixe"),
+&"RESET": SubResource("Animation_nt8jn")
+}
+
+[node name="ui" type="CanvasLayer"]
+script = ExtResource("1_q7pk6")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchors_preset = -1
+anchor_right = 1.6601181
+anchor_bottom = 1.4887408
+offset_left = 4.0
+offset_right = -0.4560547
+offset_bottom = 0.29595947
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="Player1_UI" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="Boy" type="Sprite2D" parent="HBoxContainer/Player1_UI"]
+position = Vector2(21.000061, 32)
+scale = Vector2(2.258, 2.053)
+texture = ExtResource("4_eyemg")
+region_enabled = true
+region_rect = Rect2(64.54558, 17.973976, 17.203232, 27.716324)
+
+[node name="P1_Heart1" type="Sprite2D" parent="HBoxContainer/Player1_UI"]
+position = Vector2(74, 34)
+scale = Vector2(0.06445312, 0.06640624)
+texture = ExtResource("4_j03fn")
+
+[node name="P1_Heart2" type="Sprite2D" parent="HBoxContainer/Player1_UI"]
+position = Vector2(129.99998, 33.999996)
+scale = Vector2(0.06445312, 0.06640624)
+texture = ExtResource("4_j03fn")
+
+[node name="Coins" type="Sprite2D" parent="HBoxContainer/Player1_UI"]
+position = Vector2(26.000002, 938)
+scale = Vector2(3.1250002, 2.9999971)
+texture = ExtResource("5_m78vo")
+
+[node name="C" type="Node" parent="HBoxContainer/Player1_UI"]
+
+[node name="CoinLabel" type="Label" parent="HBoxContainer/Player1_UI/C"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 51.0
+offset_top = -35.0
+offset_right = 84.0
+offset_bottom = -12.0
+grow_vertical = 0
+
+[node name="Player2_UI" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+alignment = 2
+
+[node name="P2_Heart1" type="Sprite2D" parent="HBoxContainer/Player2_UI"]
+position = Vector2(1821, 35)
+scale = Vector2(0.06445312, 0.06640624)
+texture = ExtResource("1_s83e8")
+
+[node name="P2_Heart2" type="Sprite2D" parent="HBoxContainer/Player2_UI"]
+position = Vector2(1876.1931, 34.715496)
+scale = Vector2(0.06445312, 0.06640624)
+texture = ExtResource("1_s83e8")
+
+[node name="Girl" type="Sprite2D" parent="HBoxContainer/Player2_UI"]
+position = Vector2(1767.0001, 31)
+scale = Vector2(2.258, 2.053)
+texture = ExtResource("3_7slmo")
+region_enabled = true
+region_rect = Rect2(60.93831, 17.781483, 22.578964, 31.302635)
+
+[node name="Keys" type="Sprite2D" parent="HBoxContainer/Player2_UI"]
+position = Vector2(156, 938)
+scale = Vector2(3.125, 3)
+texture = ExtResource("6_smcll")
+
+[node name="K" type="Node" parent="HBoxContainer/Player2_UI"]
+
+[node name="KeyLabel" type="Label" parent="HBoxContainer/Player2_UI/K"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 190.0
+offset_top = -35.0
+offset_right = 228.0
+offset_bottom = -12.0
+grow_vertical = 0
+vertical_alignment = 1
+
+[node name="LoseHeart" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("8_ryf15")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_g0wmg")
+}

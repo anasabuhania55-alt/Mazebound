@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cco2gsd40x8sb"]
+
+[ext_resource type="AudioStream" uid="uid://bq62kqxq5aj5s" path="res://Sounds/BackgroundMusic/puzzle-22367.mp3" id="1_pu4hd"]
+
+[node name="BackgroundMusic" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_pu4hd")
+autoplay = true
+bus = &"Music"

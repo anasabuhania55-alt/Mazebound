@@ -1,0 +1,90 @@
+[gd_scene load_steps=10 format=3 uid="uid://djnkfdqabm0yw"]
+
+[ext_resource type="Texture2D" uid="uid://blwsoyrrmo7g8" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/peaks_1.png" id="1_2ru27"]
+[ext_resource type="Script" uid="uid://dheyqn6jjoapk" path="res://Script/trap.gd" id="1_i2gj4"]
+[ext_resource type="Texture2D" uid="uid://dep3r33kj7owo" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/peaks_2.png" id="2_i2gj4"]
+[ext_resource type="Texture2D" uid="uid://ciajrbwsh4kqv" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/peaks_3.png" id="3_iy7nk"]
+[ext_resource type="Texture2D" uid="uid://bcydowuarnyr0" path="res://Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/peaks_4.png" id="4_06wkk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3fik4"]
+size = Vector2(11, 14.75)
+
+[sub_resource type="Animation" id="Animation_vosba"]
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.6666667, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3_iy7nk"), ExtResource("4_06wkk"), ExtResource("2_i2gj4"), ExtResource("1_2ru27")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.66566104),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_jml3w"]
+resource_name = "trap"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.03333333, 0.26666668, 0.53333336, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_2ru27"), ExtResource("2_i2gj4"), ExtResource("3_iy7nk"), ExtResource("4_06wkk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_msa3n"]
+_data = {
+&"RESET": SubResource("Animation_vosba"),
+&"trap": SubResource("Animation_jml3w")
+}
+
+[node name="trap" type="Area2D"]
+collision_layer = 32
+collision_mask = 2
+script = ExtResource("1_i2gj4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("3_iy7nk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1.375)
+shape = SubResource("RectangleShape2D_3fik4")
+disabled = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_msa3n")
+}
+autoplay = "RESET"

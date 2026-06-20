@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://lin8slwdxkmf"
+path="res://.godot/imported/collect-points-190037.mp3-c767d6e58a99151bd7f71c4281488889.mp3str"
+
+[deps]
+
+source_file="res://Sounds/collect coin/collect-points-190037.mp3"
+dest_files=["res://.godot/imported/collect-points-190037.mp3-c767d6e58a99151bd7f71c4281488889.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
